@@ -1,6 +1,6 @@
 # GardenAnalyzer
 
-Passive Computer Vision video analyzer built to detect lane ends and stops in Minecraft singleplayer farming recordings (`.mp4`) purely from pixels — no game memory reading, no coordinates, no automation.
+Passive Computer Vision video analyzer built to detect lane ends and stops in Minecraft farming gameplay recordings (`.mp4`) purely from pixels — no game memory reading, no coordinates, no automation.
 
 Combines classical Computer Vision (**OpenCV** frame-differencing motion analysis) with Deep Learning (**YOLO11-cls** fine-tuned on CUDA) using simple **sensor fusion** and temporal smoothing.
 
